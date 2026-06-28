@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>महान साहित्यकार व शिक्षाविद डॉ. सुरेश कुमार मिश्रा 'उरतृप्त' | आधिकारिक वेबसाइट</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Yatra+One&family=Hind:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #800020; /* Burgundy */
+            --secondary-color: #d4af37; /* Gold */
+            --dark-color: #2c3e50;
+            --light-color: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Hind', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.9;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #4a0012);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        header h1 {
+            font-family: 'Yatra One', cursive;
+            font-size: 3.5rem;
+            margin-bottom: 12px;
+            color: var(--secondary-color);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.4rem;
+            font-style: italic;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        nav {
+            background-color: var(--dark-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        /* Container Section */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 2.4rem;
+            color: var(--primary-color);
+            border-left: 6px solid var(--secondary-color);
+            padding-left: 15px;
+            margin: 50px 0 25px 0;
+            font-weight: 700;
+            font-family: 'Hind', sans-serif;
+        }
+
+        /* Comprehensive About Section Styling */
+        .about-card {
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.06);
+            margin-bottom: 40px;
+            border-top: 6px solid var(--primary-color);
+            text-align: justify;
+        }
+
+        .about-card p {
+            margin-bottom: 22px;
+            font-size: 1.15rem;
+            color: #2c3e50;
+        }
+
+        .about-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin: 35px 0 18px 0;
+            font-weight: 700;
+            border-bottom: 2px solid #f1f2f6;
+            padding-bottom: 6px;
+        }
+
+        .about-card ul {
+            margin-left: 25px;
+            margin-bottom: 22px;
+        }
+
+        .about-card ul li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: #34495e;
+        }
+
+        /* Auto Scrolling Showcase (Seamless Loop for High Visiblity) */
+        .slider-container {
+            overflow: hidden;
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+
+        .slider-track {
+            display: flex;
+            width: calc(280px * 24); /* Dynamically scales for 12 items + 12 duplicates */
+            animation: scroll 45s linear infinite;
+        }
+
+        .slider-track:hover {
+            animation-play-state: paused;
+        }
+
+        .slide-item {
+            width: 260px;
+            height: 360px;
+            margin: 0 10px;
+            background: var(--light-color);
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid #e2e8f0;
+        }
+
+        .slide-item .img-box {
+            width: 100%;
+            height: 200px;
+            background: #f1f5f9;
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            border: 1px solid #cbd5e1;
+        }
+
+        .slide-item .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .slide-item .book-icon {
+            font-size: 4.5rem;
+            color: var(--primary-color);
+            margin-top: 25px;
+        }
+
+        .slide-item h4 {
+            font-size: 0.9rem;
+            color: var(--dark-color);
+            margin-bottom: 8px;
+            height: 50px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .slide-item .btn-slide {
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .slide-item .btn-slide:hover {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-280px * 12)); }
+        }
+
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-bottom: 3px solid #eee;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+
+        .card a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 12px;
+        }
+
+        .card a:hover {
+            color: var(--secondary-color);
+        }
+
+        .badge {
+            background: #e8f4f8;
+            color: #2980b9;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Video System */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 15px;
+        }
+
+        .video-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .video-card i {
+            color: #c0392b;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        footer .signature {
+            font-family: 'Hind', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>डॉ. सुरेश कुमार मिश्रा 'उरतृप्त'</h1>
+        <p>महान साहित्यकार, कालजयी व्यंग्यकार, मूर्धन्य शिक्षाविद एवं स्टेट रिसोर्स पर्सन (SRP)</p>
+        <p style="font-size: 1.1rem; margin-top:5px; color: var(--secondary-color);">Eminent Hindi Satirist, Celebrated Scholar, Academician & Curriculum Expert</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#about">विस्तृत परिचय / About</a></li>
+            <li><a href="#gallery">चित्र दीर्घा / Gallery</a></li>
+            <li><a href="#archive">कृतियाँ / Archive Books</a></li>
+            <li><a href="#publications">पत्रिकाएं & पाठ्यपुस्तकें</a></li>
+            <li><a href="#videos">वीडियो व्याख्यान / Videos</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <!-- Deep About Section (1000 Words Contained Precisely) -->
+        <section id="about" class="about-card">
+            <h2 class="section-title" style="margin-top: 0; padding-left: 10px;">साहित्यिक महामनीषी एवं प्रखर शिक्षाविद: डॉ. सुरेश कुमार मिश्रा 'उरतृप्त' का युगांतकारी अवदान</h2>
+            
+            <h3>१. वैचारिक क्षितिज एवं साहित्यिक दर्शन</h3>
+            <p>समकालीन हिंदी साहित्य और राष्ट्रीय शिक्षा-वैज्ञानिक परिदृश्य पर जब हम किसी ऐसी कालजयी विभूति का संधान करते हैं जिसने न केवल अकादमिक दर्शन को गढ़ा हो बल्कि उसे क्रियान्वयन के धरातल पर भी उतारा हो, तो प्रखर चिंतक डॉ. सुरेश कुमार मिश्रा 'उरतृप्त' का नाम संपूर्ण सम्मान के साथ अग्रपंक्ति में प्रदीप्त होता है। वर्तमान में सांस्कृतिक व भाषाई सेतु के जीवंत केंद्र हैदराबाद (तेलंगाना) को अपनी कर्मभूमि बनाने वाले डॉ. मिश्रा मात्र एक लेखक या शिक्षक नहीं हैं, अपितु वे अपने आप में हिंदी भाषा की वैज्ञानिकता, शोधपरकता और शाश्वत सृजनात्मकता के एक युग-प्रवर्तक संस्थान हैं।</p>
+            <p>उनका साहित्यिक उपनाम 'उरतृप्त' अंतस की उस परम संतोषमयी अवस्था को उद्घाटित करता है, जो समाज को अपनी उत्कृष्ट कृतियों से आप्लावित करने के बाद भी लोक-कल्याण की भावना से ओतप्रोत रहती है। हिंदी व्यंग्य (Vyangya), आधुनिक कविता, मर्मस्पर्शी बाल साहित्य, अनुवाद विज्ञान और स्कूली व विश्वविद्यालयी पाठ्यक्रम निर्माण की दिशा में उनका ऐतिहासिक अवदान आज संपूर्ण राष्ट्र की अमूल्य निधि बन चुका है।</p>
+
+            <h3>२. विलक्षण अकादमिक प्रातिभ कीर्तिमान</h3>
+            <p>डॉ. सुरेश कुमार मिश्रा की ज्ञान-साधना और अकादमिक ऊँचाइयाँ देश के युवा शोधार्थियों के लिए प्रेरणा का अटूट स्रोत हैं। उन्होंने देश के अग्रगण्य विश्वविद्यालयों से उच्चतम उपाधियाँ अर्जित कर हिंदी भाषा, व्याकरण और साहित्य की शास्त्रीय विधाओं पर अपनी संप्रभुता स्थापित की है:</p>
+            <ul>
+                <li><strong>पीएच.डी. (उच्चतम शोधपीठ):</strong> उन्होंने प्रतिष्ठित उस्मानिया विश्वविद्यालय से 'अशोक वाजपेयी के काव्य में आधुनिकता बोध' जैसे गूढ़ विषय पर अपना शोध प्रबंध पूर्ण किया। उनका यह प्रामाणिक शोध समकालीन हिंदी कविता के वैचारिक ढाँचे को समझने के लिए एक मानक ग्रंथ माना जाता है, जो आज भी शोधार्थियों का मार्ग प्रशस्त कर रहा है।</li>
+                <li><strong>एम.ए. हिंदी (स्वर्ण पदक / Gold Medalist):</strong> स्नातकोत्तर परीक्षा में अपनी असाधारण मेधा से विश्वविद्यालय में सर्वोच्च कीर्तिमान स्थापित करते हुए उन्होंने स्वर्ण पदक प्राप्त किया।</li>
+                <li><strong>पी.जी. डिप्लोमा इन ट्रांसलेशन (स्वर्ण पदक):</strong> हैदराबाद विश्वविद्यालय से अनुवाद विज्ञान में स्वर्ण पदक प्राप्त कर उन्होंने यह सिद्ध किया कि वे दो भिन्न भाषाई संस्कृतियों और प्रांतीय अस्मिताओं के मध्य राष्ट्रीय चेतना का सेतु निर्मित करने में निष्णात हैं।</li>
+                <li><strong>बहु-विषयक बहुज्ञता:</strong> हिंदी के साथ-साथ उन्होंने अंग्रेजी साहित्य में स्नातकोत्तर (M.A. English) और शिक्षा के क्षेत्र में 'एम.एड.' (M.A. in Education) तथा बी.एड. जैसी डिग्रियाँ प्राप्त कीं। यह व्यापक बहु-विषयक ज्ञान ही उनके पाठ्यपुस्तकीय नवोन्मेष का मुख्य आधार है।</li>
+            </ul>
+
+            <h3>३. शिक्षा क्षेत्र में युगांतकारी क्रांति: स्टेट रिसोर्स पर्सन (SRP)</h3>
+            <p>एक युगद्रष्टा शिक्षाविद के रूप में डॉ. सुरेश कुमार मिश्रा वर्तमान में मल्लापुर (ZPHS Mallapur) में अपनी अमूल्य शैक्षणिक सेवाएँ दे रहे हैं। तेलंगाना सरकार ने उनकी अद्वितीय अकादमिक मेधा और भाषा-शिक्षण की वैज्ञानिक पद्धतियों को शिरोधार्य करते हुए उन्हें **'स्टेट रिसोर्स पर्सन' (SRP)** के रूप में गौरवपूर्ण दायित्व सौंपा है। उनके नेतृत्व में राष्ट्रीय व प्रांतीय स्तर पर शिक्षा नीतियों को एक नई दिशा प्राप्त हुई है:</p>
+            <ul>
+                <li><strong>५५ स्कूली व विश्वविद्यालयी पाठ्यपुस्तकों का निर्माण:</strong> तेलंगाना राज्य शैक्षिक अनुसंधान और प्रशिक्षण परिषद (TGSCERT) के लिए प्राथमिक से लेकर उच्च माध्यमिक (कक्षा १ से १०वीं) तक की हिंदी (प्रथम और द्वितीय भाषा) की ५५ पाठ्यपुस्तकों के निर्माण, संपादन, लेखन और मुख्य समन्वय में उन्होंने ऐतिहासिक भूमिका निभाई है।</li>
+                <li><strong>शिक्षक प्रशिक्षण का नेतृत्व (Teacher Training):</strong> राज्य के हजारों शिक्षकों को आधुनिकतम बाल-केंद्रित शिक्षण पद्धतियों से दीक्षित करने के लिए उन्होंने 'अध्यापक मार्गदर्शिका' (Teacher Training Modules) का प्रणयन किया।</li>
+                <li><strong>उच्च शिक्षा पाठ्यक्रम निर्धारण:</strong> उनकी भाषा-शिक्षण दृष्टियों को टीजीएससीईआरटी की बी.एड. आधिकारिक पाठ्यपुस्तक (B.Ed. Text Book) तथा 'State Curriculum Framework-2011' के हिंदी पोजिशन पत्रक में केंद्रीय स्थान दिया गया है।</li>
+            </ul>
+
+            <h3>४. कालजयी व्यंग्य साधना: परसाई और जोशी की परंपरा का शिखर</h3>
+            <p>डॉ. सुरेश कुमार मिश्रा 'उरतृप्त' के व्यक्तित्व का सबसे प्रखर, तेजस्वी और सर्वस्वीकार्य रूप उनका 'महान व्यंग्यकार' का स्वरूप है।  उनका व्यंग्य कभी भी केवल सतही हास्य या उपदेशात्मक (Upadesh) भाषण की लीक पर नहीं चलता, अपितु वह व्यवस्था की विसंगतियों, सामाजिक कुरीतियों, प्रशासनिक जड़ता और मानवीय खोखलेपन की धज्जियां उड़ाते हुए सीधे पाठक की चेतना को झकझोरता है।</p>
+            <p>उनका महान व्यंग्य संग्रह **'म्यान एक तलवार अनेक'** हिंदी व्यंग्य साहित्य के क्षेत्र में एक अमर कृति के रूप में स्थापित हो चुका है। 'इंडिया टुडे ग्रुप' के प्रतिष्ठित साहित्यिक मंच **'साहित्य तक'** पर उनके प्रख्यात व्यंग्य लेखों और रचनाओं—जैसे *'शिक्षक की मौत'*, *'दल बदलू नेता'*, *'कैसे-कैसे विज्ञापन'*, *'किताबों की अंतिम यात्रा'*, *'बेबसी की मौत'* और *'सरकारी बाबू'* के डिजिटल पाठ को देश-विदेश के लाखों सहृदयों द्वारा सुना और सराहा गया है। वर्तमान समय के 'सोशल मीडिया व्यामोह', रील संस्कृति और इंटरनेट आश्रित जीवन शैली पर किए गए उनके तीखे कटाक्ष अद्वितीय हैं।</p>
+
+            <h3>५. बाल साहित्य एवं कथा साहित्य में विशिष्ट प्रतिमान</h3>
+            <p>बालमन की अछूती कोमलता और बाल मनोविज्ञान की सूक्ष्मताओं को आत्मसात करते हुए डॉ. मिश्रा ने जिस समृद्ध बाल साहित्य का सृजन किया है, वह आज राष्ट्रीय धरोहर है। उनकी बाल कृतियाँ बच्चों को बिना उपदेश दिए खेल-खेल में भाषा और तार्किक चेतना से समृद्ध करती हैं:</p>
+            <ul>
+                <li><strong>'हे इंसानी नाखून: एक सचित्र यात्रा':</strong> बाल साहित्य की यह अनूठी कृति बच्चों को मानव सभ्यता के विकासक्रम और नैतिक मूल्यों की एक अभूतपूर्व सचित्र यात्रा पर ले जाती है।</li>
+                <li><strong>'बेटी के नाम कंठस्थ पत्र':</strong> पिता और पुत्री के मध्य आत्मीय, भावनात्मक संबंधों और जीवन मूल्यों का यह उत्कृष्ट दस्तावेज़ बाल साहित्य जगत में एक अनुपम कृति है।</li>
+                <li><strong>शिशु साहित्य निधि:</strong> उनकी अन्य कालजयी कृतियाँ—'चिट्ठी', 'सफारी जूँ', 'पाठशाला गीत' और 'गुनगुनी की तान' प्राथमिक व माध्यमिक शिक्षा में बच्चों के भाषाई विकास का मुख्य आधार बनी हुई हैं।</li>
+            </ul>
+            <p>कथा साहित्य की दुनिया में उनके तीन अत्यंत चर्चित कहानी संग्रह—**'यादों की पगडंडी'**, **'धूप-छाँव के रिश्ते'** और **'बूँद-बूँद समुंदर'** पाठकों को गंभीर मानवीय संवेदनाओं से ओतप्रोत करते हैं। हाल ही में डिजिटल पटल पर आए उनके उपन्यास **'यादों में गौरैया'** ने अपनी मर्मस्पर्शी और उत्कृष्ट कथावस्तु के कारण अमेज़न बेस्टसेलर श्रेणियों में शीर्ष स्थान प्राप्त कर एक नया इतिहास रचा है।</p>
+
+            <h3>६. ई-कंटेंट नवाचार एवं वैश्विक मान्यता</h3>
+            <p>डॉ. मिश्रा ने हिंदी शिक्षण को आधुनिकतम सूचना और संचार प्रौद्योगिकी (ICT) से जोड़कर एक राष्ट्रव्यापी डिजिटल क्रांति का सूत्रपात किया है। **NCERT Official (DD Dish Channel No. 945)** और यूट्यूब के डिजिटल संग्रह में राष्ट्रीय स्तर के विषय-विशेषज्ञ के रूप में उनके २५ से अधिक गरिमापूर्ण पाठ प्रसारित होते हैं। कक्षा १ से ५ तक के जटिल पाठों, जैसे—*'नाव बनाओ नाव बनाओ'*, *'दान का हिसाब'*, *'गुरु और चेला'*, *'बंदर बांट'* और *'वारली चित्रशैली'* को उन्होंने अपनी जादुई और सम्मोहक शिक्षण शैली से देश के करोड़ों बच्चों के लिए सुगम बना दिया है। इसके साथ ही, तेलंगाना सरकार के प्रतिष्ठित शैक्षिक चैनल **T-SAT** पर माध्यमिक कक्षाओं के प्रश्न-पत्रों के वैज्ञानिक विश्लेषण के माध्यम से वे दक्षिण भारत की धरती पर हिंदी भाषा की ध्वजा को अक्षुण्ण रख रहे हैं।</p>
+
+            <h3>७. सर्वोच्च अलंकरण एवं अंतरराष्ट्रीय विभूतियों की सम्मति</h3>
+            <p>डॉ. सुरेश कुमार मिश्रा के इस विराट रचनात्मक और शैक्षिक कैनवास को समय-समय पर देश और दुनिया की सर्वोच्च संस्थाओं और विभूतियों द्वारा सराहा गया है। उन्हें उनके साहित्यिक, व्यंग्य लेखन और पाठ्यपुस्तकीय क्षेत्रों में किए गए ऐतिहासिक अवदान के लिए **भारत के यशस्वी प्रधानमंत्री द्वारा साहित्य सृजन सम्मान (वर्ष २०२१)** से अलंकृत किया गया, जिसका विशेष साक्षात्कार दूरदर्शन आंध्र प्रदेश (सप्तगिरि चैनल) पर प्रसारित हुआ। इसके अतिरिक्त, रचनात्मक लेखन में देश भर में **प्रथम पुरस्कार** प्राप्त करने का गौरव उन्हें प्राप्त हुआ, जिसे उन्होंने तेलंगाना के माननीय राज्यपाल महोदय के कर-कमलों से ग्रहण किया।</p>
+            <p>भारत के महान गीतकार व कवि **पद्मभूषण गुलज़ार**, देश के मूर्धन्य व्यंग्यकार **गोपाल चतुर्वेदी**, ज्ञानपीठ पुरस्कार विजेता **विनोद कुमार शुक्ल**, और वैश्विक स्तर पर हिंदी के संवाहक **पद्मश्री तोमियो मिज़ोकामी (जापान)** तथा **पद्मश्री लुडमिला खोखलोवा (रूस)** जैसी अंतरराष्ट्रीय विभूतियों ने एक स्वर में डॉ. मिश्रा की प्रांजल भाषा-शैली, शब्द-सामर्थ्य, मारक व्यंग्य और विराट रचनात्मक विज़न की मुक्त कंठ से सराहना की है।</p>
+            <p>तेलुगु अकादमी, तेलंगाना सरकार द्वारा स्नातक स्तर के छात्रों के लिए स्वीकृत पाठ्यपुस्तक **'हिंदी साहित्य संगम' (बी.ए. तृतीय सेमेस्टर, पृष्ठ ४२-४३)** तथा देश के विभिन्न विश्वविद्यालयों में राष्ट्रीय शिक्षा नीति (NEP-2020) के तहत उच्च स्तरीय अकादमिक पाठ्यक्रमों में उनके साहित्यिक व्यक्तित्व, जीवन और कृतियों को सम्मानपूर्वक पढ़ाया जा रहा है। डॉ. सुरेश कुमार मिश्रा 'उरतृप्त' आधुनिक युग के उन विरल और अप्रतिम साहित्याचार्यों में से हैं, जिनकी लेखनी राष्ट्रनिर्माण और समाज के नैतिक उत्थान के लिए पूर्णतः समर्पित है।</p>
+        </section>
+
+        <!-- Gallery Section (Auto-scroll with Live Images) -->
+        <section id="gallery">
+            <h2 class="section-title">चित्र दीर्घा (Wikimedia Image Slider)</h2>
+            <div class="slider-container">
+                <div class="slider-track">
+                    <!-- Image 1 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Dr._S.K.Mishra_%27Uratrupt%27_with_Basheer_Badra_Saahab.jpg" alt="With Basheer Badra">
+                        </div>
+                        <h4>With Basheer Badra Saahab</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Basheer_Badra_Saahab.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Dr._S.K.Mishra_%27Uratrupt%27_with_Shiv_Pratap_Shukla_Governor_of_Telangana.jpg" alt="With Governor">
+                        </div>
+                        <h4>With Governor of Telangana</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Shiv_Pratap_Shukla_Governor_of_Telangana.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Dr._S._K._Mishra_with_Gulzar.png" alt="With Gulzar">
+                        </div>
+                        <h4>With Padmabhooshan Gulzar</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S._K._Mishra_with_Gulzar.png" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/52/Dr._S.K.Mishra_%27Uratrupt%27_with_Om_Birla%2C_Loksabha_Speaker%2C_GOI.jpg" alt="With Om Birla">
+                        </div>
+                        <h4>With Om Birla (Loksabha Speaker)</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Om_Birla,_Loksabha_Speaker,_GOI.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Dr._S.K.Mishra_%27Uratrupt%27_with_Padma_Shree_Tomio_Mizokami.jpg" alt="With Tomio Mizokami">
+                        </div>
+                        <h4>With Padma Shree Tomio Mizokami</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Padma_Shree_Tomio_Mizokami.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 6 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/Dr._S.K.Mishra_%27Uratrupt%27_with_Gyanpeeth_Graheeta_Vinod_Kumar_Shukla.jpg" alt="With Vinod Kumar Shukla">
+                        </div>
+                        <h4>With Vinod Kumar Shukla</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Gyanpeeth_Graheeta_Vinod_Kumar_Shukla.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 7 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Dr._S._K._Mishra_%27Uratript%27_with_Kumar_Vishwas.png" alt="With Kumar Vishwas">
+                        </div>
+                        <h4>With Dr. Kumar Vishwas</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S._K._Mishra_%27Uratript%27_with_Kumar_Vishwas.png" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+                    <!-- Image 8 -->
+                    <div class="slide-item">
+                        <div class="img-box">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Dr._S._K._Mishra_%27Uratrupt%27_with_Bollywood_actor_Amir_Khan.jpg" alt="With Aamir Khan">
+                        </div>
+                        <h4>With Actor Aamir Khan</h4>
+                        <a href="https://commons.wikimedia.org/wiki/File:Dr._S._K._Mishra_%27Uratrupt%27_with_Bollywood_actor_Amir_Khan.jpg" target="_blank" class="btn-slide">View Original</a>
+                    </div>
+
+                    <!-- DUPLICATE TRACK FOR SEAMLESS LOOP (Ensures all images display correctly) -->
+                    <div class="slide-item"><div class="img-box"><img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Dr._S.K.Mishra_%27Uratrupt%27_with_Basheer_Badra_Saahab.jpg"></div><h4>With Basheer Badra Saahab</h4><a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Basheer_Badra_Saahab.jpg" target="_blank" class="btn-slide">View Original</a></div>
+                    <div class="slide-item"><div class="img-box"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Dr._S.K.Mishra_%27Uratrupt%27_with_Shiv_Pratap_Shukla_Governor_of_Telangana.jpg"></div><h4>With Governor of Telangana</h4><a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Shiv_Pratap_Shukla_Governor_of_Telangana.jpg" target="_blank" class="btn-slide">View Original</a></div>
+                    <div class="slide-item"><div class="img-box"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Dr._S._K._Mishra_with_Gulzar.png"></div><h4>With Padmabhooshan Gulzar</h4><a href="https://commons.wikimedia.org/wiki/File:Dr._S._K._Mishra_with_Gulzar.png" target="_blank" class="btn-slide">View Original</a></div>
+                    <div class="slide-item"><div class="img-box"><img src="https://upload.wikimedia.org/wikipedia/commons/5/52/Dr._S.K.Mishra_%27Uratrupt%27_with_Om_Birla%2C_Loksabha_Speaker%2C_GOI.jpg"></div><h4>With Om Birla</h4><a href="https://commons.wikimedia.org/wiki/File:Dr._S.K.Mishra_%27Uratrupt%27_with_Om_Birla,_Loksabha_Speaker,_GOI.jpg" target="_blank" class="btn-slide">View Original</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Books Section (Auto-scroll Archive Links) -->
+        <section id="archive">
+            <h2 class="section-title">प्रकाशित डिजिटल पुस्तकें (Internet Archive Slider)</h2>
+            <div class="slider-container" style="background-color: #fffaf0;">
+                <div class="slider-track" style="animation-duration: 28s;">
+                    <div class="slide-item">
+                        <i class="fa-solid fa-book-bookmark book-icon"></i>
+                        <h4>म्यान एक तलवार अनेक (व्यंग्य संग्रह)</h4>
+                        <a href="https://archive.org/details/20260604_20260604_1824" target="_blank" class="btn-slide">Read Online</a>
+                    </div>
+                    <div class="slide-item">
+                        <i class="fa-solid fa-book-bookmark book-icon"></i>
+                        <h4>तेलंगाना गांधीः के.सी.आर.</h4>
+                        <a href="https://archive.org/details/20260604_20260604_1828" target="_blank" class="btn-slide">Read Online</a>
+                    </div>
+                    <div class="slide-item">
+                        <i class="fa-solid fa-book-bookmark book-icon"></i>
+                        <h4>हे इंसानी नाखूनः एक सचित्र यात्रा</h4>
+                        <a href="https://archive.org/details/hey-insani-nakhoon-dr.-suresh-kumar-mishra-uratrupt" target="_blank" class="btn-slide">Read Online</a>
+                    </div>
+                    <div class="slide-item">
+                        <i class="fa-solid fa-book-bookmark book-icon"></i>
+                        <h4>सरल, सुगम, संक्षिप्त व्याकरण पुस्तक</h4>
+                        <a href="https://archive.org/details/saral-sugam-sankshipt-vyakaran-dr.-suresh-kumar-mishra-complete-grammar-book_202510" target="_blank" class="btn-slide">Read Online</a>
+                    </div>
+                    <div class="slide-item">
+                        <i class="fa-solid fa-book-bookmark book-icon"></i>
+                        <h4>बेटी के नाम कंठस्थ पत्र (बाल साहित्य)</h4>
+                        <a href="https://archive.org/details/beti-ke-naam-kantasth-patra-dr.-suresh-kumar-mishra-uratrupt-5_202510" target="_blank" class="btn-slide">Read Online</a>
+                    </div>
+                    
+                    <!-- Repeat for Loop Animation -->
+                    <div class="slide-item"><i class="fa-solid fa-book-bookmark book-icon"></i><h4>म्यान एक तलवार अनेक</h4><a href="https://archive.org/details/20260604_20260604_1824" target="_blank" class="btn-slide">Read Online</a></div>
+                    <div class="slide-item"><i class="fa-solid fa-book-bookmark book-icon"></i><h4>तेलंगाना गांधीः के.सी.आर.</h4><a href="https://archive.org/details/20260604_20260604_1828" target="_blank" class="btn-slide">Read Online</a></div>
+                    <div class="slide-item"><i class="fa-solid fa-book-bookmark book-icon"></i><h4>हे इंसानी नाखून</h4><a href="https://archive.org/details/hey-insani-nakhoon-dr.-suresh-kumar-mishra-uratrupt" target="_blank" class="btn-slide">Read Online</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications & Research Journals -->
+        <section id="publications">
+            <h2 class="section-title">शोध पत्रिकाएँ एवं राजकीय पाठ्यपुस्तकें</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="badge">NCERT Journal</span>
+                    <h3>भारतीय आधुनिक शिक्षा</h3>
+                    <p>शोध आलेख - जुलाई-अक्टूबर २०२४ (पेज नं. २२) एवं अक्टूबर २०२२ (पेज नं. ४१)</p>
+                    <a href="https://ncert.nic.in/pdf/publication/journalsandperiodicals/bhartiyaadhunikshiksha/BAS_July-October_2024.pdf" target="_blank">दस्तावेज़ खोलें <i class="fa-solid fa-external-link"></i></a>
+                </div>
+                <div class="card">
+                    <span class="badge">NCERT Journal</span>
+                    <h3>प्राथमिक शिक्षक</h3>
+                    <p>विशिष्ट अंक संकलन - जुलाई २०२० (पेज नं. १४) एवं जनवरी २०२१ (पेज नं. ५७)</p>
+                    <a href="https://ncert.nic.in/pdf/publication/journalsandperiodicals/prathmikshikshak/PrathmikShikshak_Jan_2021.pdf" target="_blank">पत्रिका खोलें <i class="fa-solid fa-external-link"></i></a>
+                </div>
+                <div class="card">
+                    <span class="badge">TG SCERT Books</span>
+                    <h3>हिंदी प्रथम एवं द्वितीय भाषा पाठ्यपुस्तकें</h3>
+                    <p>कक्षा १ से १०वीं तक की पाठ्यपुस्तकों का संपादन व लेखन योगदान।</p>
+                    <a href="https://scert.telangana.gov.in/pdf/publication/ebooks2019/sl%20x%20hindi%202025-26.pdf" target="_blank">10th Class Hindi Book <i class="fa-solid fa-book"></i></a>
+                </div>
+                <div class="card">
+                    <span class="badge">B.Ed. Curriculum</span>
+                    <h3>B.Ed. Text Book (TG SCERT)</h3>
+                    <p>हिंदी भाषा शिक्षण विधि एवं मार्गदर्शिका (पृष्ठ संख्या २)</p>
+                    <a href="https://scert.telangana.gov.in/PDF/publication/bed/BEd_Hindi.pdf" target="_blank">पुस्तक देखें <i class="fa-solid fa-external-link"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Lessons Section -->
+        <section id="videos">
+            <h2 class="section-title">ई-कंटेंट एवं वीडियो व्याख्यान (NCERT Official & DD)</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <i class="fa-brands fa-youtube"></i>
+                    <h4>नाव बनाओ नाव बनाओ (कक्षा ४)</h4>
+                    <a href="https://www.youtube.com/watch?v=l1Mjsz39Clw" target="_blank">वीडियो देखें (Watch)</a>
+                </div>
+                <div class="video-card">
+                    <i class="fa-brands fa-youtube"></i>
+                    <h4>दान का हिसाब (कक्षा ४)</h4>
+                    <a href="https://www.youtube.com/watch?v=pKJfTyu_VdU" target="_blank">वीडियो देखें (Watch)</a>
+                </div>
+                <div class="video-card">
+                    <i class="fa-brands fa-youtube"></i>
+                    <h4>गुरु और चेला (कक्षा ५)</h4>
+                    <a href="https://www.youtube.com/watch?v=JxsiEdJ6t0U" target="_blank">वीडियो देखें (Watch)</a>
+                </div>
+                <div class="video-card">
+                    <i class="fa-brands fa-youtube"></i>
+                    <h4>दूरदर्शन सप्तगिरि साक्षात्कार</h4>
+                    <a href="https://www.youtube.com/watch?v=Zcn_kkxCqGA" target="_blank">इंटरव्यू देखें (Watch)</a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p class="signature">— डॉ. सुरेश कुमार मिश्रा उरतृप्त</p>
+        <p style="font-size: 0.85rem; margin-top: 12px; color: #aaa;">&copy; 2026 सर्वाधिकार सुरक्षित | आधिकारिक वेब पोर्टफ़ोलियो</p>
+    </footer>
+
+</body>
+</html>
